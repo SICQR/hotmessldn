@@ -1,0 +1,20 @@
+{
+  "name": "hotmessldn",
+  "version": "1.0.0",
+  "description": "Hot Mess London Website",
+  "main": "index.html",
+  "scripts": {
+    "build": "npm run clean && npm run copy-assets",
+    "clean": "rm -rf dist && mkdir -p dist",
+    "copy-assets": "cp -r src/* dist/",
+    "dev": "npx http-server src -p 3000 -o",
+    "start": "npx http-server dist -p 8080",
+    "deploy": "npm run build && echo 'Ready for deployment'"
+  },
+  "keywords": ["website", "hotmess", "london"],
+  "author": "SICQR",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
